@@ -1,0 +1,15 @@
+{
+  "name": "Active Plumbing and Heating LTD",
+  "short_name": "Active PH",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#040B14",
+  "theme_color": "#FF6A00",
+  "icons": [
+    {
+      "src": "./images/logo-active-redesigned.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

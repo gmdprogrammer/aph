@@ -1,0 +1,38 @@
+export const BUSINESS = {
+  name: 'Active Plumbing and Heating LTD',
+  shortName: 'Active',
+  tagline: 'Plumbing & Heating',
+  phoneDisplay: '07346 814212',
+  phoneHref: 'tel:07346814212',
+  email: 'Stacey@activeph.co.uk',
+  emailHref: 'mailto:Stacey@activeph.co.uk',
+  whatsappNumber: '447346814212',
+  whatsappBase: 'https://wa.me/447346814212',
+  whatsappHref:
+    "https://wa.me/447346814212?text=Hi%20Active%20Plumbing%20%26%20Heating%2C%20I'd%20like%20to%20enquire%20about%20your%20plumbing%20and%20heating%20services.",
+  facebook: 'https://www.facebook.com/1210996712104275',
+  instagram: 'https://www.instagram.com/activeph_ltd',
+  googleMapsCid: 'https://maps.google.com/maps?cid=3955709691635873816',
+  rating: 5.0,
+  reviewCount: 9,
+  companyNo: '17331208',
+  vatNo: '524 5301 22',
+  experienceYears: 20,
+  guaranteeMonths: 12,
+  blueLightDiscountPercent: 5,
+  responseSla: '48 hours',
+  hoursSummary: 'Mon–Fri: 08:00 – 17:00',
+  hoursDetail: [
+    { day: 'Monday', time: '08:00 – 17:00', open: true },
+    { day: 'Tuesday', time: '08:00 – 17:00', open: true },
+    { day: 'Wednesday', time: '08:00 – 17:00', open: true },
+    { day: 'Thursday', time: '08:00 – 17:00', open: true },
+    { day: 'Friday', time: '08:00 – 17:00', open: true },
+    { day: 'Saturday', time: 'Closed (Emergency enquiries considered)', open: false },
+    { day: 'Sunday', time: 'Closed (Emergency enquiries considered)', open: false },
+  ],
+  hoursNote:
+    'Closed on weekends and public bank holidays. Call us directly as we may be able to assist with urgent emergencies outside standard working hours.',
+  // Optional free Formspree / Web3Forms endpoint — leave empty for instant WhatsApp & Email handoff
+  formEndpoint: '',
+} as const;

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://activeph.co.uk/</loc><priority>1.0</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/about-us</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/services</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/services/boiler-repairs</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/rates</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/areas-we-cover</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/areas-we-cover/guildford</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/areas-we-cover/woking</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/areas-we-cover/chessington</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/areas-we-cover/worcester-park</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/areas-we-cover/sutton</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/areas-we-cover/wimbledon</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/areas-we-cover/aldershot</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/areas-we-cover/putney</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/testimonials</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/faqs</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>https://activeph.co.uk/#/contact-us</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+</urlset>
